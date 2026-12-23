@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="96" fill="#232f3e"/>
+  <rect x="96" y="120" width="320" height="220" rx="28" fill="#fff"/>
+  <rect x="128" y="152" width="256" height="20" rx="10" fill="#ff9900"/>
+  <rect x="128" y="196" width="200" height="14" rx="7" fill="#9ba7b6"/>
+  <rect x="128" y="226" width="230" height="14" rx="7" fill="#9ba7b6"/>
+  <text x="256" y="428" font-family="Arial, sans-serif" font-size="76" font-weight="700" fill="#ff9900" text-anchor="middle">DEA-C01</text>
+</svg>

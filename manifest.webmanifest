@@ -1,0 +1,17 @@
+{
+  "name": "AWS Data Engineer Associate Study",
+  "short_name": "DEA-C01",
+  "description": "Flashcards and practice quizzes for the AWS Certified Data Engineer - Associate exam",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#232f3e",
+  "theme_color": "#232f3e",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" },
+    { "src": "icons/icon.svg", "sizes": "any", "type": "image/svg+xml" }
+  ]
+}
